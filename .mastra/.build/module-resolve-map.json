@@ -1,0 +1,10 @@
+{
+  "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\.mastra\\.build\\typescript.mjs": {},
+  "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\.mastra\\.build\\@mastra-loggers.mjs": {
+    "pino": "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\node_modules\\.pnpm\\@mastra+loggers@0.10.18_@ma_1e02c0f9651224d1dfab46fcdd02a25b\\node_modules\\@mastra\\loggers\\dist\\index.js",
+    "pino-pretty": "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\node_modules\\.pnpm\\@mastra+loggers@0.10.18_@ma_1e02c0f9651224d1dfab46fcdd02a25b\\node_modules\\@mastra\\loggers\\dist\\index.js"
+  },
+  "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\.mastra\\.build\\@mastra-libsql.mjs": {
+    "@libsql/client": "C:\\Users\\hp\\Desktop\\Paul\\nurse-agent\\node_modules\\.pnpm\\@mastra+libsql@0.16.1_@mast_5b252ec2a25fe66bc27cf87cf3301680\\node_modules\\@mastra\\libsql\\dist\\index.js"
+  }
+}

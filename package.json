@@ -1,0 +1,33 @@
+{
+  "name": "nurse-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "deploy": "mastra deploy",
+    "start": "node --import=./.mastra/output/instrumentation.mjs .mastra/output/index.mjs"
+  },
+  "keywords": [
+    "ai agent",
+    "mastra",
+    "healthcare",
+    "healthcare-agent"
+  ],
+  "author": "Paul Ajijola",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "mastra": "^0.17.7",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@mastra/core": "^0.23.3",
+    "@mastra/libsql": "^0.16.1",
+    "@mastra/loggers": "^0.10.18",
+    "@mastra/memory": "^0.15.10",
+    "zod": "^4.1.12"
+  }
+}
